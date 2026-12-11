@@ -1,0 +1,1979 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- META TAG SEO & OPEN GRAPH -->
+  <title>English Activity — English Games Sessions Registration 🎮</title>
+  <meta name="description" content="Daftar hadir dan registrasi resmi kegiatan English Activity: English Games Sessions. Kuota terbatas 100 peserta! Asah kemampuan bahasa Inggris lewat permainan seru dan interaktif." />
+  <meta name="keywords" content="English Activity, English Games Sessions, English Club, Registration Form, Daftar Hadir Kegiatan" />
+  <meta name="author" content="English Activity Committee" />
+  <meta property="og:title" content="English Activity — English Games Sessions Registration 🎮✨" />
+  <meta property="og:description" content="Ayo bergabung di English Games Sessions! Amankan kursimu sekarang sebelum kuota 100 peserta penuh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230d9488'/%3E%3Cstop offset='55%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%23facc15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='630' fill='url(%23g)'/%3E%3Ctext x='600' y='290' font-family='sans-serif' font-size='68' font-weight='bold' fill='white' text-anchor='middle'%3EEnglish Activity%3C/text%3E%3Ctext x='600' y='370' font-family='sans-serif' font-size='36' fill='%23fef08a' text-anchor='middle'%3EEnglish Games Sessions Registration%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --tosca: #0d9488;
+      --tosca-light: #14b8a6;
+      --tosca-soft: #ccfbf1;
+      --purple: #8b5cf6;
+      --purple-light: #a78bfa;
+      --purple-soft: #ede9fe;
+      --yellow: #facc15;
+      --yellow-dark: #eab308;
+      --yellow-soft: #fef9c3;
+
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --text-light: #64748b;
+
+      --glass-bg: rgba(255, 255, 255, 0.86);
+      --glass-bg-strong: rgba(255, 255, 255, 0.96);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --shadow-glass: 0 20px 45px -15px rgba(15, 23, 42, 0.14), 0 4px 16px -4px rgba(139, 92, 246, 0.12);
+
+      --danger: #ef4444;
+      --danger-soft: #fee2e2;
+      --success: #10b981;
+      --success-soft: #d1fae5;
+
+      --radius-lg: 24px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 12% 15%, rgba(20, 184, 166, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(167, 139, 250, 0.34) 0%, transparent 46%),
+        radial-gradient(circle at 80% 85%, rgba(250, 204, 21, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 18% 82%, rgba(13, 148, 136, 0.22) 0%, transparent 45%),
+        linear-gradient(135deg, #f0fdfa 0%, #f5f3ff 52%, #fefce8 100%);
+      background-attachment: fixed;
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1, h2, h3, h4, .font-heading { font-family: 'Poppins', sans-serif; }
+
+    /* Floating SVG Background Shapes */
+    .floating-bg { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .float-shape { position: absolute; opacity: 0.52; will-change: transform; animation: floatSlow 8s ease-in-out infinite; }
+    .shape-1 { top: 6%; left: 4%; width: 76px; animation-delay: 0s; }
+    .shape-2 { top: 14%; right: 6%; width: 86px; animation-delay: 1.8s; animation-duration: 9.5s; }
+    .shape-3 { bottom: 18%; left: 5%; width: 80px; animation-delay: 3.2s; animation-duration: 10s; }
+    .shape-4 { bottom: 10%; right: 5%; width: 74px; animation-delay: 2.4s; }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-15px) rotate(5deg); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in { animation: fadeInUp 0.5s ease-out both; }
+
+    .container { width: 100%; max-width: 980px; margin: 0 auto; padding: 0 16px; position: relative; z-index: 2; }
+    .topbar { padding: 16px 0 6px; }
+
+    .nav-glass {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--glass-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border); border-radius: 999px; padding: 10px 18px;
+      box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.1);
+    }
+
+    .brand-mini {
+      display: flex; align-items: center; gap: 10px; text-decoration: none;
+      color: var(--text-main); font-weight: 700; font-family: 'Poppins', sans-serif; font-size: 1rem;
+    }
+
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--tosca), var(--purple));
+      color: #fff; display: grid; place-items: center; font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .nav-btn {
+      border: none; background: transparent; color: var(--text-muted); font-family: 'Inter', sans-serif;
+      font-size: 0.85rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+      text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center; gap: 6px;
+    }
+    .nav-btn:hover { background: rgba(139, 92, 246, 0.1); color: var(--purple); }
+    .nav-btn.active {
+      background: linear-gradient(135deg, var(--tosca), var(--purple));
+      color: #ffffff; box-shadow: 0 4px 14px rgba(139, 92, 246, 0.28);
+    }
+
+    /* Hero */
+    .hero { text-align: center; padding: 24px 0 18px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px; background: var(--yellow-soft);
+      border: 1.5px solid #fde047; color: #854d0e; font-weight: 700; font-size: 0.8rem;
+      padding: 6px 16px; border-radius: 999px; margin-bottom: 12px;
+      box-shadow: 0 4px 12px rgba(250, 204, 21, 0.25);
+    }
+    .hero-title {
+      font-size: clamp(2rem, 5vw, 3.05rem); font-weight: 800; line-height: 1.15;
+      background: linear-gradient(135deg, var(--tosca) 10%, var(--purple) 70%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 6px; letter-spacing: -0.02em;
+    }
+    .hero-subtitle { font-size: clamp(1.05rem, 2.5vw, 1.32rem); font-weight: 600; color: var(--text-main); margin-bottom: 10px; }
+    .hero-desc { max-width: 620px; margin: 0 auto 18px; color: var(--text-muted); font-size: 0.94rem; }
+    .hero-illustration { max-width: 430px; margin: 0 auto; }
+
+    /* Glass Cards & Quota */
+    .glass-card {
+      background: var(--glass-bg); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border); border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-glass); padding: 28px; margin-bottom: 26px;
+    }
+    .form-wrapper { max-width: 670px; margin: 0 auto 30px; }
+
+    .quota-box {
+      background: linear-gradient(135deg, rgba(204, 251, 241, 0.78), rgba(237, 233, 254, 0.82));
+      border: 1.5px solid rgba(139, 92, 246, 0.24); border-radius: var(--radius-md);
+      padding: 18px 20px; margin-bottom: 22px;
+    }
+    .quota-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .quota-count { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.06rem; color: var(--text-main); display: flex; align-items: center; gap: 8px; }
+    .quota-pill { font-size: 0.78rem; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: var(--yellow); color: #422006; }
+    .quota-pill.full { background: var(--danger); color: #ffffff; }
+    .progress-track { width: 100%; height: 12px; background: rgba(255, 255, 255, 0.9); border-radius: 999px; overflow: hidden; border: 1px solid rgba(148, 163, 184, 0.25); }
+    .progress-fill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--tosca), var(--purple), var(--yellow-dark)); transition: width 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .sync-status { margin-top: 8px; font-size: 0.77rem; color: var(--text-muted); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+    .closed-banner {
+      display: none; background: var(--danger-soft); border: 1.5px solid #fca5a5; color: #991b1b;
+      padding: 16px 18px; border-radius: var(--radius-md); font-weight: 700; text-align: center;
+      margin-bottom: 22px; font-size: 0.98rem;
+    }
+    .closed-banner.visible { display: block; animation: fadeInUp 0.35s ease; }
+
+    /* Form */
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full-width { grid-column: 1 / -1; }
+    label { font-weight: 600; font-size: 0.9rem; color: var(--text-main); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .req-star { color: var(--danger); margin-left: 3px; }
+    .char-counter { font-size: 0.78rem; font-weight: 500; color: var(--text-light); }
+    .char-counter.valid { color: var(--tosca); font-weight: 600; }
+
+    input[type="text"], input[type="tel"], input[type="email"], input[type="password"], input[type="url"], textarea {
+      width: 100%; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: var(--text-main);
+      background: rgba(255, 255, 255, 0.94); border: 1.5px solid #cbd5e1; border-radius: var(--radius-sm);
+      padding: 12px 14px; transition: var(--transition); outline: none;
+    }
+    input:focus, textarea:focus { border-color: var(--purple); background: #ffffff; box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.15); }
+    input.is-invalid, textarea.is-invalid { border-color: var(--danger); background: #fffafa; box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12); }
+    input.is-valid, textarea.is-valid { border-color: var(--tosca-light); }
+    input:disabled, textarea:disabled { background: #f1f5f9; color: #94a3b8; cursor: not-allowed; }
+    textarea { resize: vertical; min-height: 110px; }
+
+    .error-msg { font-size: 0.8rem; font-weight: 500; color: var(--danger); min-height: 18px; display: flex; align-items: center; gap: 4px; }
+
+    .btn-submit {
+      width: 100%; margin-top: 8px; padding: 15px 24px; border: none; border-radius: var(--radius-md);
+      font-family: 'Poppins', sans-serif; font-size: 1.05rem; font-weight: 700; color: #ffffff;
+      background: linear-gradient(135deg, var(--tosca) 0%, var(--purple) 100%);
+      box-shadow: 0 12px 26px -8px rgba(139, 92, 246, 0.5); cursor: pointer; transition: var(--transition);
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    }
+    .btn-submit:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 16px 32px -8px rgba(13, 148, 136, 0.52); }
+    .btn-submit:disabled { background: #94a3b8; box-shadow: none; cursor: not-allowed; opacity: 0.78; }
+
+    .spinner {
+      width: 18px; height: 18px; border: 2.5px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff; border-radius: 50%; animation: spin 0.75s linear infinite; display: none;
+    }
+    .btn-submit.loading .spinner { display: inline-block; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Success Ticket */
+    .success-ticket {
+      display: none; margin-top: 22px; background: linear-gradient(135deg, #ecfdf5 0%, #f5f3ff 100%);
+      border: 2px dashed var(--tosca); border-radius: var(--radius-md); padding: 20px; text-align: center;
+      animation: fadeInUp 0.4s ease;
+    }
+    .success-ticket.visible { display: block; }
+    .ticket-badge {
+      display: inline-block; background: var(--yellow); color: #422006; font-weight: 800;
+      font-family: 'Poppins', sans-serif; padding: 4px 14px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 8px;
+    }
+    .proof-box {
+      background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.74rem; color: var(--text-muted);
+      word-break: break-all; margin: 12px 0; text-align: left;
+    }
+
+    /* Views & Tables */
+    .view-section { display: none; }
+    .view-section.active { display: block; animation: fadeInUp 0.45s ease; }
+    .section-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+    .section-title { font-size: 1.4rem; font-weight: 700; color: var(--text-main); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 18px; }
+    .search-input { flex: 1; min-width: 220px; }
+
+    .btn-action {
+      border: none; border-radius: var(--radius-sm); padding: 10px 15px; font-family: 'Inter', sans-serif;
+      font-weight: 600; font-size: 0.85rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      transition: var(--transition); text-decoration: none;
+    }
+    .btn-tosca { background: var(--tosca); color: #fff; }
+    .btn-tosca:hover { background: #0f766e; }
+    .btn-purple { background: var(--purple); color: #fff; }
+    .btn-purple:hover { background: #7c3aed; }
+    .btn-yellow { background: var(--yellow); color: #422006; }
+    .btn-yellow:hover { background: var(--yellow-dark); }
+    .btn-wa { background: #16a34a; color: #ffffff; }
+    .btn-wa:hover { background: #15803d; }
+    .btn-outline { background: rgba(255, 255, 255, 0.9); border: 1.5px solid #cbd5e1; color: var(--text-main); }
+    .btn-outline:hover { border-color: var(--purple); color: var(--purple); }
+    .btn-danger-sm {
+      background: var(--danger-soft); color: #b91c1c; border: 1px solid #fca5a5;
+      padding: 6px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .btn-danger-sm:hover { background: var(--danger); color: #fff; }
+
+    .table-wrap { width: 100%; overflow-x: auto; border-radius: var(--radius-md); border: 1px solid rgba(203, 213, 225, 0.75); background: var(--glass-bg-strong); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; text-align: left; }
+    thead { background: linear-gradient(135deg, rgba(13, 148, 136, 0.14), rgba(139, 92, 246, 0.16)); }
+    th { font-family: 'Poppins', sans-serif; font-weight: 600; color: var(--text-main); padding: 13px 14px; white-space: nowrap; border-bottom: 1.5px solid #e2e8f0; }
+    td { padding: 12px 14px; border-bottom: 1px solid #f1f5f9; vertical-align: top; color: var(--text-main); }
+    tbody tr:hover { background: rgba(245, 243, 255, 0.65); }
+    .reason-cell { max-width: 280px; min-width: 180px; white-space: normal; line-height: 1.45; color: var(--text-muted); }
+    .status-chip { display: inline-flex; align-items: center; gap: 4px; font-size: 0.74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--success-soft); color: #065f46; white-space: nowrap; }
+    .empty-state { text-align: center; padding: 40px 20px; color: var(--text-light); }
+
+    /* Admin Panels */
+    .admin-lock { max-width: 440px; margin: 20px auto; text-align: center; }
+    .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .stat-box { background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(203, 213, 225, 0.65); border-radius: var(--radius-md); padding: 14px 16px; }
+    .stat-label { font-size: 0.78rem; color: var(--text-light); font-weight: 600; }
+    .stat-value { font-family: 'Poppins', sans-serif; font-size: 1.48rem; font-weight: 800; color: var(--tosca); }
+
+    .admin-share-banner {
+      background: linear-gradient(135deg, rgba(13, 148, 136, 0.12), rgba(139, 92, 246, 0.14));
+      border: 1.5px solid rgba(13, 148, 136, 0.3); border-radius: var(--radius-md);
+      padding: 16px; margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 12px;
+    }
+
+    details.admin-accordion {
+      background: rgba(255, 255, 255, 0.88); border: 1px solid rgba(139, 92, 246, 0.25);
+      border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 18px;
+    }
+    details.admin-accordion summary { font-weight: 700; font-size: 0.92rem; cursor: pointer; color: var(--purple); list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    details.admin-accordion summary::-webkit-details-marker { display: none; }
+
+    /* Modals & Toast */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.62); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; padding: 18px; z-index: 9998;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-card {
+      background: #ffffff; border-radius: var(--radius-md); max-width: 560px; width: 100%;
+      max-height: 88vh; overflow-y: auto; padding: 24px; box-shadow: 0 24px 48px rgba(15, 23, 42, 0.25);
+      animation: fadeInUp 0.25s ease;
+    }
+    .code-snippet {
+      background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.75rem;
+      line-height: 1.45; overflow-x: auto; margin: 10px 0; white-space: pre;
+    }
+
+    .toast-container { position: fixed; bottom: 22px; right: 22px; z-index: 9999; display: flex; flex-direction: column; gap: 10px; max-width: calc(100vw - 36px); }
+    .toast {
+      background: #1e293b; color: #ffffff; padding: 14px 18px; border-radius: var(--radius-md);
+      box-shadow: 0 16px 32px rgba(15, 23, 42, 0.25); font-size: 0.9rem; font-weight: 500;
+      display: flex; align-items: center; gap: 10px; border-left: 5px solid var(--yellow); animation: fadeInUp 0.3s ease;
+    }
+    .toast.success { border-left-color: var(--tosca-light); }
+    .toast.error { border-left-color: var(--danger); }
+
+    /* Footer */
+    footer { margin-top: auto; padding: 24px 0 32px; position: relative; z-index: 2; }
+    .footer-glass {
+      background: var(--glass-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--glass-border); border-radius: var(--radius-lg); padding: 22px 26px;
+      display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: center; font-size: 0.86rem; color: var(--text-muted);
+    }
+    .footer-title { font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--text-main); font-size: 1rem; margin-bottom: 6px; }
+    .footer-meta { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 6px; }
+    .footer-contact { text-align: right; }
+    .secret-admin-trigger { color: var(--text-light); text-decoration: none; font-size: 0.78rem; opacity: 0.8; }
+    .secret-admin-trigger:hover { opacity: 1; color: var(--purple); }
+
+    @media (max-width: 720px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .glass-card { padding: 20px 16px; }
+      .footer-glass { grid-template-columns: 1fr; text-align: left; }
+      .footer-contact { text-align: left; }
+      .nav-glass { border-radius: 20px; justify-content: center; }
+      .toast-container { left: 18px; right: 18px; bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating SVG Shapes -->
+  <div class="floating-bg" aria-hidden="true">
+    <svg class="float-shape shape-1" viewBox="0 0 100 100" fill="none">
+      <rect x="12" y="12" width="76" height="76" rx="18" fill="#14b8a6" fill-opacity="0.22" stroke="#0d9488" stroke-width="3"/>
+      <circle cx="34" cy="34" r="6" fill="#0d9488"/><circle cx="66" cy="34" r="6" fill="#0d9488"/>
+      <circle cx="50" cy="50" r="6" fill="#facc15"/><circle cx="34" cy="66" r="6" fill="#0d9488"/><circle cx="66" cy="66" r="6" fill="#0d9488"/>
+    </svg>
+    <svg class="float-shape shape-2" viewBox="0 0 110 100" fill="none">
+      <path d="M20 18H90C97.7 18 104 24.3 104 32V64C104 71.7 97.7 78 90 78H45L24 94V78H20C12.3 78 6 71.7 6 64V32C6 24.3 12.3 18 20 18Z" fill="#8b5cf6" fill-opacity="0.2" stroke="#8b5cf6" stroke-width="3"/>
+      <text x="55" y="55" font-family="Poppins, sans-serif" font-weight="700" font-size="22" fill="#7c3aed" text-anchor="middle">PLAY!</text>
+    </svg>
+    <svg class="float-shape shape-3" viewBox="0 0 100 110" fill="none">
+      <rect x="16" y="10" width="68" height="90" rx="14" transform="rotate(-8 50 55)" fill="#facc15" fill-opacity="0.26" stroke="#eab308" stroke-width="3"/>
+      <text x="50" y="60" font-family="Poppins, sans-serif" font-weight="800" font-size="20" fill="#a16207" text-anchor="middle">A-Z</text>
+    </svg>
+    <svg class="float-shape shape-4" viewBox="0 0 100 100" fill="none">
+      <path d="M50 8L60 40L92 50L60 60L50 92L40 60L8 50L40 40L50 8Z" fill="#a78bfa" fill-opacity="0.25" stroke="#8b5cf6" stroke-width="2.5"/>
+    </svg>
+  </div>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="container">
+      <nav class="nav-glass" aria-label="Navigasi Utama">
+        <a href="#daftar" class="brand-mini" onclick="navigateTo('daftar')">
+          <span class="brand-dot">🎮</span>
+          <span>English Activity</span>
+        </a>
+        <div class="nav-links">
+          <a href="#daftar" id="nav-daftar" class="nav-btn active" onclick="navigateTo('daftar')">✨ Form Daftar</a>
+          <a href="#daftar-peserta" id="nav-peserta" class="nav-btn" onclick="navigateTo('daftar-peserta')">📚 Daftar Peserta (<span id="navQuotaBadge">0</span>)</a>
+          <a href="#admin" id="nav-admin" class="nav-btn" onclick="navigateTo('admin')">🔐 Admin</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero animate-in">
+      <div class="hero-badge">
+        <span>🎮 Fun Learning</span><span>•</span><span>📚 Interactive English</span><span>•</span><span>✨ Free Entry</span>
+      </div>
+      <h1 class="hero-title">English Activity</h1>
+      <p class="hero-subtitle">English Games Sessions Registration</p>
+      <p class="hero-desc">
+        Tingkatkan kepercayaan diri berbahasa Inggris melalui permainan kata, tebak gaya, trivia seru, dan tantangan tim yang interaktif!
+      </p>
+
+      <div class="hero-illustration" aria-hidden="true">
+        <svg viewBox="0 0 460 130" width="100%" height="auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(42, 16) rotate(-7)">
+            <rect x="0" y="0" width="108" height="82" rx="16" fill="#ffffff" stroke="#14b8a6" stroke-width="3"/>
+            <rect x="10" y="10" width="88" height="24" rx="8" fill="#ccfbf1"/>
+            <text x="54" y="26" font-family="Poppins, sans-serif" font-size="12" font-weight="700" fill="#0f766e" text-anchor="middle">WORD CARD</text>
+            <text x="54" y="57" font-family="Poppins, sans-serif" font-size="18" font-weight="800" fill="#0d9488" text-anchor="middle">SPEAK!</text>
+          </g>
+          <g transform="translate(154, 8)">
+            <rect x="0" y="0" width="154" height="78" rx="22" fill="url(#bubbleGrad)" stroke="#ffffff" stroke-width="3"/>
+            <path d="M62 78L77 96L92 78H62Z" fill="#8b5cf6"/>
+            <text x="77" y="34" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#fef08a" text-anchor="middle">ENGLISH GAMES</text>
+            <text x="77" y="56" font-family="Poppins, sans-serif" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">LET'S PLAY! 🎲</text>
+          </g>
+          <g transform="translate(318, 18) rotate(7)">
+            <rect x="0" y="0" width="96" height="80" rx="18" fill="#fef9c3" stroke="#eab308" stroke-width="3"/>
+            <circle cx="26" cy="24" r="5.5" fill="#ca8a04"/><circle cx="70" cy="24" r="5.5" fill="#ca8a04"/>
+            <circle cx="48" cy="42" r="6" fill="#8b5cf6"/>
+            <circle cx="26" cy="60" r="5.5" fill="#ca8a04"/><circle cx="70" cy="60" r="5.5" fill="#ca8a04"/>
+          </g>
+          <defs>
+            <linearGradient id="bubbleGrad" x1="0" y1="0" x2="154" y2="78" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0d9488"/><stop offset="100%" stop-color="#8b5cf6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </section>
+
+    <!-- VIEW 1: FORM PENDAFTARAN (#daftar) -->
+    <section id="view-daftar" class="view-section active">
+      <div class="glass-card form-wrapper animate-in">
+        <div class="quota-box">
+          <div class="quota-header">
+            <div class="quota-count">
+              <span>🎟️</span>
+              <span id="quotaText">0 / 100 Peserta Terdaftar</span>
+            </div>
+            <span id="quotaRemainingPill" class="quota-pill">Sisa 100 Kuota</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quotaProgressBar">
+            <div class="progress-fill" id="quotaProgressFill"></div>
+          </div>
+          <div class="sync-status">
+            <span id="syncIndicator">🟢 Menghubungkan ke server cloud...</span>
+            <span id="quotaPercentText">0% Terisi</span>
+          </div>
+        </div>
+
+        <div id="closedBanner" class="closed-banner" role="alert">
+          ❌ Pendaftaran Ditutup — Kuota 100 peserta sudah penuh
+        </div>
+
+        <form id="registrationForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName"><span>Nama Lengkap <span class="req-star">*</span></span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Contoh: Aulia Rahma Putri" autocomplete="name" required />
+              <span class="error-msg" id="err-fullName"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="classInst"><span>Kelas / Instansi <span class="req-star">*</span></span></label>
+              <input type="text" id="classInst" name="classInst" placeholder="Contoh: XI IPA 2 / Univ. Sriwijaya" required />
+              <span class="error-msg" id="err-classInst"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="whatsapp"><span>Nomor WhatsApp <span class="req-star">*</span></span></label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" autocomplete="tel" required />
+              <span class="error-msg" id="err-whatsapp"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email"><span>Email <span class="req-star">*</span></span></label>
+              <input type="email" id="email" name="email" placeholder="Contoh: aulia@email.com" autocomplete="email" required />
+              <span class="error-msg" id="err-email"></span>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="reason">
+                <span>Alasan Ingin Mengikuti Kegiatan <span class="req-star">*</span></span>
+                <span class="char-counter" id="reasonCounter">0 / 300 karakter (min. 20)</span>
+              </label>
+              <textarea id="reason" name="reason" minlength="20" maxlength="300" placeholder="Ceritakan mengapa kamu ingin mengikuti English Games Sessions..." required></textarea>
+              <span class="error-msg" id="err-reason"></span>
+            </div>
+          </div>
+
+          <button type="submit" id="submitBtn" class="btn-submit">
+            <span class="spinner" aria-hidden="true"></span>
+            <span id="submitBtnText">Daftar Sekarang 🚀</span>
+          </button>
+        </form>
+
+        <div id="successTicket" class="success-ticket">
+          <div class="ticket-badge" id="ticketNumberBadge">PESERTA #1 / 100</div>
+          <h3 style="margin-bottom: 6px; color: var(--tosca);">🎉 Pendaftaran Berhasil!</h3>
+          <p id="ticketSummary" style="font-size: 0.9rem; color: var(--text-muted);"></p>
+          <div class="proof-box" id="ticketProofCode" aria-label="Kode Bukti Pendaftaran"></div>
+          <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px;">
+            <a id="ticketWaShareBtn" href="#" target="_blank" rel="noopener" class="btn-action btn-wa">
+              📲 Kirim Bukti ke WhatsApp Admin
+            </a>
+            <button type="button" class="btn-action btn-yellow" onclick="copyTicketProof()">
+              📋 Salin Kode Bukti
+            </button>
+            <a href="#daftar-peserta" class="btn-action btn-tosca" onclick="navigateTo('daftar-peserta')">
+              📚 Lihat Daftar Peserta
+            </a>
+            <button type="button" class="btn-action btn-outline" onclick="resetSuccessTicket()">
+              ➕ Daftarkan Peserta Lain
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: DAFTAR PESERTA PUBLIK (#daftar-peserta) -->
+    <section id="view-peserta" class="view-section">
+      <div class="glass-card">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">📚 Daftar Peserta Terdaftar (Publik)</h2>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">
+              Menampilkan peserta resmi <strong>English Games Sessions</strong> (<span id="publicCountLabel">0 / 100</span>). Demi privasi, nomor WhatsApp disensor otomatis.
+            </p>
+          </div>
+          <a href="#daftar" class="btn-action btn-purple" onclick="navigateTo('daftar')">✨ Kembali ke Form Daftar</a>
+        </div>
+
+        <div class="toolbar">
+          <input type="text" id="publicSearchInput" class="search-input" placeholder="🔍 Cari nama peserta atau kelas / instansi..." oninput="renderPublicTable()" />
+          <button type="button" class="btn-action btn-outline" onclick="refreshAllDataSources(true)">🔄 Segarkan Data</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 60px;">No</th>
+                <th>Nama Lengkap</th>
+                <th>Kelas / Instansi</th>
+                <th>No. WhatsApp</th>
+                <th>Waktu Daftar</th>
+              </tr>
+            </thead>
+            <tbody id="publicTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: DASHBOARD ADMIN (#admin) -->
+    <section id="view-admin" class="view-section">
+      <div id="adminLockBox" class="glass-card admin-lock">
+        <div style="font-size: 2.4rem; margin-bottom: 8px;">🔐</div>
+        <h2 style="margin-bottom: 6px;">Panel Admin Panitia</h2>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px;">
+          Masukkan kata sandi khusus panitia untuk mengakses data pendaftar, sinkronisasi Google Sheets, dan ekspor laporan.
+        </p>
+        <form onsubmit="unlockAdmin(event)">
+          <div class="form-group" style="text-align: left; margin-bottom: 12px;">
+            <label for="adminPinInput">Kata Sandi Admin</label>
+            <input type="password" id="adminPinInput" placeholder="Masukkan kata sandi..." autocomplete="current-password" required />
+            <span class="error-msg" id="err-adminPin"></span>
+          </div>
+          <button type="submit" id="adminUnlockBtn" class="btn-submit" style="padding: 12px;">Buka Dashboard Admin 🔓</button>
+        </form>
+      </div>
+
+      <div id="adminPanelBox" class="glass-card" style="display: none;">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">🛠️ Dashboard Admin — English Activity</h2>
+            <p id="adminSyncBadge" style="font-size: 0.86rem; color: var(--tosca); font-weight: 600;">
+              🟢 Live Cloud Server Terhubung
+            </p>
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button type="button" class="btn-action btn-outline" onclick="refreshAllDataSources(true)">🔄 Sync Data</button>
+            <button type="button" class="btn-action btn-outline" onclick="lockAdmin()">🔒 Kunci Admin</button>
+          </div>
+        </div>
+
+        <div class="admin-share-banner">
+          <div style="flex: 1; min-width: 220px;">
+            <div style="font-weight: 700; font-size: 0.95rem; color: var(--text-main);">
+              🔗 Bagikan Link Pendaftaran ke Peserta
+            </div>
+            <p style="font-size: 0.82rem; color: var(--text-muted);">
+              Tautan ini otomatis membawa konfigurasi server & Google Sheets agar semua pengisian dari HP peserta langsung masuk ke tabel Admin ini.
+            </p>
+          </div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <button type="button" class="btn-action btn-purple" onclick="copyShareableRegistrationLink()">
+              📋 Salin Link Pendaftaran
+            </button>
+            <button type="button" class="btn-action btn-wa" onclick="shareRegistrationLinkToWA()">
+              📲 Bagikan ke WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box"><div class="stat-label">Total Terdaftar</div><div class="stat-value" id="adminStatTotal">0</div></div>
+          <div class="stat-box"><div class="stat-label">Sisa Kuota</div><div class="stat-value" style="color: var(--purple);" id="adminStatRemaining">100</div></div>
+          <div class="stat-box"><div class="stat-label">Persentase Kuota</div><div class="stat-value" style="color: var(--yellow-dark);" id="adminStatPercent">0%</div></div>
+        </div>
+
+        <details class="admin-accordion">
+          <summary>
+            <span>📗 Hubungkan Google Sheets (Untuk Hosting Statis GitHub Pages / Netlify / Vercel)</span>
+            <span style="font-size: 0.8rem;">Klik untuk buka/tutup ▼</span>
+          </summary>
+          <div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #e2e8f0;">
+            <div class="form-group" style="margin-bottom: 10px;">
+              <label for="adminSheetsUrlInput">URL Web App Google Apps Script (<code>.../exec</code>)</label>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <input type="url" id="adminSheetsUrlInput" style="flex: 1; min-width: 240px;" placeholder="https://script.google.com/macros/s/.../exec" />
+                <button type="button" class="btn-action btn-tosca" onclick="saveSheetsEndpoint()">💾 Simpan & Aktifkan</button>
+                <button type="button" class="btn-action btn-outline" onclick="openSheetsGuideModal()">📖 Lihat Cara & Kode Script</button>
+              </div>
+            </div>
+            <p style="font-size: 0.78rem; color: var(--text-light);">
+              💡 Setelah menyimpan URL di atas, klik <strong>"Salin Link Pendaftaran"</strong> di bagian atas agar peserta yang membuka link otomatis terhubung ke Google Sheet Anda.
+            </p>
+          </div>
+        </details>
+
+        <div class="toolbar">
+          <input type="text" id="adminSearchInput" class="search-input" placeholder="🔍 Cari nama, kelas, email, atau alasan..." oninput="renderAdminTable()" />
+          <button type="button" class="btn-action btn-outline" onclick="openImportModal()">📥 Import Bukti dari Chat WA</button>
+          <button type="button" class="btn-action btn-tosca" onclick="exportToCSV()">📄 Export ke CSV</button>
+          <button type="button" class="btn-action btn-yellow" onclick="exportToExcel()">📊 Export ke Excel</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th><th>Nama</th><th>Kelas / Instansi</th><th>WA</th><th>Email</th><th>Alasan Mengikuti</th><th>Waktu Daftar</th><th>Status</th><th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="adminTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-glass">
+        <div>
+          <div class="footer-title">🎮 English Activity — English Games Sessions</div>
+          <p>Belajar dan berlatih bahasa Inggris tanpa rasa canggung lewat permainan edukatif.</p>
+          <div class="footer-meta">
+            <span>📅 Sabtu, 19 Desember 2026</span>
+            <span>⏰ 09.00 – 12.00 WIB</span>
+            <span>📍 MAN 1 Palembang</span>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <div class="footer-title">📞 Kontak Panitia</div>
+          <p>WhatsApp: <a href="https://wa.me/6283833684019" target="_blank" rel="noopener" style="color: var(--tosca); font-weight: 600; text-decoration: none;">083833684019</a></p>
+          <p>Email: <a href="mailto:kgsmfadhilihsanihsan@gmail.com" style="color: var(--purple); font-weight: 600; text-decoration: none;">kgsmfadhilihsanihsan@gmail.com</a></p>
+          <div style="margin-top: 6px;">
+            <a href="#admin" class="secret-admin-trigger" onclick="navigateTo('admin')">⚙️ Panel Panitia</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Konfirmasi Hapus -->
+  <div id="confirmModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="modal-card" style="max-width: 400px;">
+      <h3 id="confirmModalTitle" style="margin-bottom: 8px; font-size: 1.1rem;">🗑️ Konfirmasi Hapus Peserta</h3>
+      <p id="confirmModalMessage" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px;"></p>
+      <div style="display: flex; gap: 10px; justify-content: flex-end;">
+        <button type="button" class="btn-action btn-outline" onclick="closeConfirmModal()">Batal</button>
+        <button type="button" class="btn-action" style="background: var(--danger); color: #fff;" id="confirmModalYesBtn">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Import Bukti dari Chat WA -->
+  <div id="importModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+    <div class="modal-card">
+      <h3 id="importModalTitle" style="margin-bottom: 8px; font-size: 1.1rem;">📥 Import Bukti Pendaftaran dari Chat WA</h3>
+      <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 12px;">
+        Tempelkan satu atau beberapa pesan WhatsApp dari peserta (yang berisi kode <code>[EA-REG:...]</code> atau link <code>#sync=...</code>) ke kotak di bawah:
+      </p>
+      <textarea id="importDataInput" rows="6" placeholder="Tempelkan pesan chat WhatsApp dari peserta di sini..."></textarea>
+      <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px;">
+        <button type="button" class="btn-action btn-outline" onclick="closeImportModal()">Tutup</button>
+        <button type="button" class="btn-action btn-tosca" onclick="processImportData()">Import & Gabungkan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Panduan & Kode Google Apps Script -->
+  <div id="sheetsGuideModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="sheetsGuideTitle">
+    <div class="modal-card">
+      <h3 id="sheetsGuideTitle" style="margin-bottom: 8px; font-size: 1.12rem;">📗 Panduan Koneksi Google Sheets (4 Langkah)</h3>
+      <ol style="font-size: 0.85rem; color: var(--text-muted); padding-left: 18px; line-height: 1.55;">
+        <li>Buka <strong>sheets.google.com</strong>, buat spreadsheet baru, ganti nama tab menjadi <code>Peserta</code>, dan isi baris 1 (A1:G1): <code>ID | Nama Lengkap | Kelas / Instansi | Nomor WhatsApp | Email | Alasan Mengikuti | Waktu Daftar</code>.</li>
+        <li>Klik menu <strong>Extensions &gt; Apps Script</strong>, hapus kode lama, lalu tempel kode berikut:</li>
+      </ol>
+      <div class="code-snippet" id="appsScriptCodeBlock">const SHEET_NAME = 'Peserta';
+const MAX_QUOTA = 100;
+
+function doGet() {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_NAME);
+  const rows = sheet.getDataRange().getValues();
+  const data = [];
+  for (let i = 1; i &lt; rows.length; i++) {
+    if (rows[i][1]) {
+      data.push({
+        id: rows[i][0], fullName: rows[i][1], classInst: rows[i][2],
+        whatsapp: String(rows[i][3]).replace(/^'/, ''), email: rows[i][4],
+        reason: rows[i][5], timestamp: rows[i][6]
+      });
+    }
+  }
+  return ContentService.createTextOutput(JSON.stringify({ status: 'success', data }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_NAME);
+    const payload = JSON.parse(e.postData.contents);
+    if (payload.action === 'delete' && payload.email) {
+      const rows = sheet.getDataRange().getValues();
+      for (let i = rows.length - 1; i &gt;= 1; i--) {
+        if (String(rows[i][4]).trim().toLowerCase() === String(payload.email).trim().toLowerCase()) {
+          sheet.deleteRow(i + 1);
+          break;
+        }
+      }
+      return jsonOut({ status: 'deleted' });
+    }
+    const item = payload.data || payload;
+    const rows = sheet.getDataRange().getValues();
+    if (rows.length - 1 &gt;= MAX_QUOTA) return jsonOut({ status: 'full' });
+    const email = String(item.email || '').trim().toLowerCase();
+    for (let i = 1; i &lt; rows.length; i++) {
+      if (String(rows[i][4]).trim().toLowerCase() === email) return jsonOut({ status: 'duplicate' });
+    }
+    sheet.appendRow([item.id, item.fullName, item.classInst, "'" + item.whatsapp, email, item.reason, item.timestamp]);
+    return jsonOut({ status: 'success' });
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function jsonOut(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}</div>
+      <ol start="3" style="font-size: 0.85rem; color: var(--text-muted); padding-left: 18px; line-height: 1.55;">
+        <li>Klik <strong>Deploy &gt; New deployment &gt; Web app</strong>, pilih <em>Execute as: Me</em> dan <em>Who has access: Anyone</em>.</li>
+        <li>Salin <strong>Web app URL</strong> (<code>.../exec</code>), simpan di Dashboard Admin, lalu bagikan link pendaftaran ke peserta.</li>
+      </ol>
+      <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px;">
+        <button type="button" class="btn-action btn-yellow" onclick="copyAppsScriptCode()">📋 Salin Kode Script</button>
+        <button type="button" class="btn-action btn-outline" onclick="closeSheetsGuideModal()">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- JavaScript: Pure-JS SHA-256, SafeStorage, Instant Submit & Real-Time Sync -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      setDoc,
+      deleteDoc,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const CONFIG = {
+      GOOGLE_SCRIPT_URL: '',
+      MAX_QUOTA: 100,
+      ADMIN_PASSWORD_HASH: '8888c4dad2df21ed47a44c0ab55af5d42ce3a0983c85fb26e0534f46fa6a0b72',
+      MAX_LOGIN_ATTEMPTS: 5,
+      LOCKOUT_SECONDS: 30,
+      STORAGE_KEY: 'english_activity_registrations_v4',
+      SHEETS_URL_STORAGE_KEY: 'english_activity_gs_url_v4',
+      COLLECTION_NAME: 'english_activity_registrations',
+      COMMITTEE_WA: '6283833684019',
+      NETWORK_TIMEOUT_MS: 4000
+    };
+
+    const safeStorage = (() => {
+      const memoryStore = new Map();
+      return {
+        getItem(key) {
+          try {
+            const val = window.localStorage.getItem(key);
+            if (val !== null) return val;
+          } catch (_) {}
+          return memoryStore.has(key) ? memoryStore.get(key) : null;
+        },
+        setItem(key, value) {
+          memoryStore.set(key, String(value));
+          try {
+            window.localStorage.setItem(key, String(value));
+          } catch (_) {}
+        }
+      };
+    })();
+
+    let registrations = [];
+    let cloudRegistrations = [];
+    let sheetsRegistrations = [];
+    let localRegistrations = [];
+
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let isCloudConnected = false;
+    let isSheetsConnected = false;
+    let isAdminUnlocked = false;
+    let failedAdminAttempts = 0;
+    let adminLockoutUntil = 0;
+    let adminLockoutTimer = null;
+    let pendingDeleteItem = null;
+
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'english-activity-games';
+
+    function encodeBase64Unicode(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach((b) => (bin += String.fromCharCode(b)));
+      return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    }
+
+    function decodeBase64Unicode(b64url) {
+      let b64 = b64url.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function withTimeout(promise, ms = CONFIG.NETWORK_TIMEOUT_MS) {
+      let timerId;
+      const timeoutPromise = new Promise((_, reject) => {
+        timerId = setTimeout(() => reject(new Error('NETWORK_TIMEOUT')), ms);
+      });
+      return Promise.race([promise, timeoutPromise]).finally(() => clearTimeout(timerId));
+    }
+
+    function readUrlParametersAndSyncHash() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const gsParam = params.get('gs');
+        if (gsParam) {
+          const decodedUrl = gsParam.startsWith('https://') ? gsParam : decodeBase64Unicode(gsParam);
+          if (decodedUrl.startsWith('https://script.google.com/')) {
+            safeStorage.setItem(CONFIG.SHEETS_URL_STORAGE_KEY, decodedUrl);
+          }
+        }
+      } catch (_) {}
+      checkMagicSyncInHash();
+    }
+
+    function checkMagicSyncInHash() {
+      const hash = window.location.hash || '';
+      if (!hash.startsWith('#sync=')) return false;
+      const encodedPayload = hash.slice('#sync='.length).trim();
+      if (!encodedPayload) return false;
+
+      try {
+        const jsonStr = decodeBase64Unicode(encodedPayload);
+        const parsed = JSON.parse(jsonStr);
+        const importedCount = ingestParticipantRecords([parsed]);
+        window.history.replaceState(null, '', window.location.pathname + window.location.search + '#admin');
+        if (importedCount > 0) {
+          showToast(`✅ Data peserta "${parsed.fullName}" berhasil disinkronkan!`, 'success');
+        } else {
+          showToast(`ℹ️ Peserta "${parsed.fullName}" sudah tercatat di daftar hadir.`, 'success');
+        }
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function getActiveSheetsUrl() {
+      try {
+        const saved = safeStorage.getItem(CONFIG.SHEETS_URL_STORAGE_KEY);
+        if (saved && saved.startsWith('https://script.google.com/')) return saved;
+      } catch (_) {}
+      if (CONFIG.GOOGLE_SCRIPT_URL && CONFIG.GOOGLE_SCRIPT_URL.startsWith('https://script.google.com/')) {
+        return CONFIG.GOOGLE_SCRIPT_URL;
+      }
+      return '';
+    }
+
+    function loadLocalRegistrations() {
+      try {
+        const raw = safeStorage.getItem(CONFIG.STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        localRegistrations = Array.isArray(parsed) ? parsed : [];
+      } catch (_) {
+        localRegistrations = [];
+      }
+      mergeAndRefreshRegistrations();
+    }
+
+    function saveLocalRegistrations() {
+      try {
+        safeStorage.setItem(CONFIG.STORAGE_KEY, JSON.stringify(localRegistrations));
+      } catch (_) {}
+    }
+
+    function normalizeEmailDocId(email) {
+      return email.trim().toLowerCase().replace(/[^a-z0-9._@-]/g, '_');
+    }
+
+    function ingestParticipantRecords(records) {
+      let addedCount = 0;
+
+      for (const item of records) {
+        if (!item || !item.fullName || !item.email) continue;
+        const emailNorm = String(item.email).trim().toLowerCase();
+        const exists = registrations.some((r) => (r.email || '').trim().toLowerCase() === emailNorm);
+        if (exists) continue;
+        if (registrations.length + addedCount >= CONFIG.MAX_QUOTA) break;
+
+        const record = {
+          id: item.id || 'REG-' + Date.now() + '-' + addedCount,
+          docId: item.docId || normalizeEmailDocId(emailNorm),
+          fullName: String(item.fullName).trim(),
+          classInst: String(item.classInst || '-').trim(),
+          whatsapp: String(item.whatsapp || '-').trim(),
+          email: emailNorm,
+          reason: String(item.reason || '-').trim(),
+          timestamp: item.timestamp || formatIndonesianDateTime(new Date()),
+          createdAtMs: item.createdAtMs || Date.now() + addedCount,
+          syncSource: 'Synced'
+        };
+
+        localRegistrations.push(record);
+        addedCount++;
+
+        if (db && currentUser) {
+          const docRef = doc(db, 'artifacts', appId, 'public', 'data', CONFIG.COLLECTION_NAME, record.docId);
+          withTimeout(setDoc(docRef, record), CONFIG.NETWORK_TIMEOUT_MS).catch(() => {});
+        }
+        if (getActiveSheetsUrl()) {
+          postToGoogleSheetsBackground({ action: 'create', data: record });
+        }
+      }
+
+      if (addedCount > 0) {
+        saveLocalRegistrations();
+        mergeAndRefreshRegistrations();
+      }
+      return addedCount;
+    }
+
+    function mergeAndRefreshRegistrations() {
+      const byEmail = new Map();
+
+      localRegistrations.forEach((item) => {
+        const key = (item.email || '').trim().toLowerCase();
+        if (key) byEmail.set(key, { ...item, syncSource: item.syncSource || 'Lokal' });
+      });
+
+      sheetsRegistrations.forEach((item) => {
+        const key = (item.email || '').trim().toLowerCase();
+        if (key) byEmail.set(key, { ...item, syncSource: 'Google Sheets' });
+      });
+
+      cloudRegistrations.forEach((item) => {
+        const key = (item.email || '').trim().toLowerCase();
+        if (key) byEmail.set(key, { ...item, syncSource: 'Cloud Live' });
+      });
+
+      const merged = Array.from(byEmail.values());
+      merged.sort((a, b) => (a.createdAtMs || 0) - (b.createdAtMs || 0));
+      registrations = merged;
+      updateAllUI();
+    }
+
+    async function initFirestoreRealtime() {
+      try {
+        if (typeof __firebase_config === 'undefined' || !__firebase_config) {
+          updateSyncIndicatorText();
+          return;
+        }
+
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await withTimeout(signInWithCustomToken(auth, __initial_auth_token), 4500);
+        } else {
+          await withTimeout(signInAnonymously(auth), 4500);
+        }
+
+        currentUser = auth.currentUser;
+        if (!currentUser) {
+          updateSyncIndicatorText();
+          return;
+        }
+
+        const colRef = collection(db, 'artifacts', appId, 'public', 'data', CONFIG.COLLECTION_NAME);
+
+        onSnapshot(
+          colRef,
+          (snapshot) => {
+            const items = [];
+            snapshot.forEach((docSnap) => {
+              items.push({ docId: docSnap.id, ...docSnap.data() });
+            });
+            cloudRegistrations = items;
+            isCloudConnected = true;
+            updateSyncIndicatorText();
+            mergeAndRefreshRegistrations();
+
+            localRegistrations.forEach((locItem) => {
+              const emailKey = (locItem.email || '').trim().toLowerCase();
+              if (emailKey && !items.some((c) => (c.email || '').trim().toLowerCase() === emailKey)) {
+                const docId = locItem.docId || normalizeEmailDocId(emailKey);
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', CONFIG.COLLECTION_NAME, docId);
+                withTimeout(setDoc(docRef, { ...locItem, docId }), CONFIG.NETWORK_TIMEOUT_MS).catch(() => {});
+              }
+            });
+
+            const emailInput = document.getElementById('email');
+            if (emailInput && emailInput.value.trim()) validateField('email');
+          },
+          () => {
+            isCloudConnected = false;
+            updateSyncIndicatorText();
+          }
+        );
+      } catch (_) {
+        isCloudConnected = false;
+        updateSyncIndicatorText();
+      }
+    }
+
+    async function syncFromGoogleSheets(showManualToast = false) {
+      const url = getActiveSheetsUrl();
+      if (!url) {
+        isSheetsConnected = false;
+        updateSyncIndicatorText();
+        return;
+      }
+
+      try {
+        const response = await withTimeout(fetch(url + '?t=' + Date.now()), 4500);
+        const result = await response.json();
+
+        if (result && result.status === 'success' && Array.isArray(result.data)) {
+          sheetsRegistrations = result.data.map((row, idx) => ({
+            id: row.id || 'GS-' + idx,
+            docId: normalizeEmailDocId(row.email || ''),
+            fullName: row.fullName,
+            classInst: row.classInst,
+            whatsapp: String(row.whatsapp || ''),
+            email: String(row.email || '').trim().toLowerCase(),
+            reason: row.reason,
+            timestamp: row.timestamp || '-',
+            createdAtMs: Date.now() - (result.data.length - idx) * 1000
+          }));
+          isSheetsConnected = true;
+          updateSyncIndicatorText();
+          mergeAndRefreshRegistrations();
+          if (showManualToast) {
+            showToast('Data berhasil disinkronkan dari Google Sheets! 🟢', 'success');
+          }
+        }
+      } catch (_) {
+        if (showManualToast) {
+          showToast('Menggunakan data lokal & cloud terbaru.', 'success');
+        }
+      }
+    }
+
+    async function postToGoogleSheetsBackground(payload) {
+      const url = getActiveSheetsUrl();
+      if (!url) return false;
+      try {
+        await withTimeout(
+          fetch(url, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          }),
+          CONFIG.NETWORK_TIMEOUT_MS
+        );
+        return true;
+      } catch (_) {
+        return false;
+      }
+    }
+
+    window.refreshAllDataSources = async function (showManualToast = false) {
+      await syncFromGoogleSheets(showManualToast);
+      mergeAndRefreshRegistrations();
+      if (showManualToast && !getActiveSheetsUrl()) {
+        showToast(
+          isCloudConnected
+            ? 'Data diperbarui secara real-time dari server cloud! 🟢'
+            : 'Data diperbarui dari penyimpanan perangkat.',
+          'success'
+        );
+      }
+    };
+
+    function updateSyncIndicatorText() {
+      const syncEl = document.getElementById('syncIndicator');
+      const adminBadge = document.getElementById('adminSyncBadge');
+      let label = '🟡 Mode Lokal (Gunakan Link WA atau Google Sheets untuk lintas perangkat)';
+
+      if (isCloudConnected && isSheetsConnected) {
+        label = '🟢 Live Cloud Server & Google Sheets Terhubung';
+      } else if (isCloudConnected) {
+        label = '🟢 Live Cloud Server Terhubung (Real-Time Lintas Perangkat)';
+      } else if (isSheetsConnected || getActiveSheetsUrl()) {
+        label = '🟢 Google Sheets Terhubung (Lintas Perangkat)';
+      }
+
+      if (syncEl) syncEl.textContent = label;
+      if (adminBadge) adminBadge.textContent = label;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadLocalRegistrations();
+      readUrlParametersAndSyncHash();
+      setupRealtimeValidation();
+      handleRouteFromHash();
+
+      const adminUrlInput = document.getElementById('adminSheetsUrlInput');
+      if (adminUrlInput) adminUrlInput.value = getActiveSheetsUrl();
+
+      initFirestoreRealtime();
+      syncFromGoogleSheets(false);
+    });
+
+    window.addEventListener('hashchange', () => {
+      checkMagicSyncInHash();
+      handleRouteFromHash();
+    });
+
+    function setupRealtimeValidation() {
+      ['fullName', 'classInst', 'whatsapp', 'email', 'reason'].forEach((fieldId) => {
+        const el = document.getElementById(fieldId);
+        if (!el) return;
+        el.addEventListener('input', () => {
+          if (fieldId === 'reason') updateReasonCharCounter();
+          validateField(fieldId);
+        });
+        el.addEventListener('blur', () => validateField(fieldId));
+      });
+    }
+
+    function updateReasonCharCounter() {
+      const reasonEl = document.getElementById('reason');
+      const counterEl = document.getElementById('reasonCounter');
+      if (!reasonEl || !counterEl) return;
+      const len = sanitizeUnicodeWhitespace(reasonEl.value).length;
+      counterEl.textContent = `${len} / 300 karakter (min. 20)`;
+      counterEl.classList.toggle('valid', len >= 20 && len <= 300);
+    }
+
+    function isDuplicateEmail(email) {
+      const normalized = email.trim().toLowerCase();
+      return registrations.some((item) => (item.email || '').trim().toLowerCase() === normalized);
+    }
+
+    function sanitizeUnicodeWhitespace(str) {
+      return String(str ?? '')
+        .replace(/[\u200B-\u200D\uFEFF\u00A0]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function normalizeWhatsAppNumber(rawInput) {
+      const cleaned = sanitizeUnicodeWhitespace(rawInput).replace(/[\s\-().]/g, '');
+      if (/^8[1-9][0-9]{7,11}$/.test(cleaned)) {
+        return '0' + cleaned;
+      }
+      if (/^\+628[1-9][0-9]{7,11}$/.test(cleaned)) {
+        return '0' + cleaned.slice(3);
+      }
+      if (/^628[1-9][0-9]{7,11}$/.test(cleaned)) {
+        return '0' + cleaned.slice(2);
+      }
+      return cleaned;
+    }
+
+    function validateField(fieldId) {
+      const el = document.getElementById(fieldId);
+      const errEl = document.getElementById('err-' + fieldId);
+      const val = sanitizeUnicodeWhitespace(el.value);
+      let errorMsg = '';
+
+      if (fieldId === 'fullName') {
+        if (!val) errorMsg = 'Nama lengkap wajib diisi.';
+        else if (val.length < 3) errorMsg = 'Nama lengkap minimal 3 karakter.';
+      }
+      if (fieldId === 'classInst') {
+        if (!val) errorMsg = 'Kelas atau instansi wajib diisi.';
+        else if (val.length < 2) errorMsg = 'Masukkan nama kelas atau instansi yang valid.';
+      }
+      if (fieldId === 'whatsapp') {
+        const normalizedPhone = normalizeWhatsAppNumber(val);
+        const waRegex = /^08[1-9][0-9]{7,11}$/;
+        if (!val) errorMsg = 'Nomor WhatsApp wajib diisi.';
+        else if (!waRegex.test(normalizedPhone)) errorMsg = 'Format nomor WA tidak valid (contoh: 081234567890 atau +6281234567890).';
+      }
+      if (fieldId === 'email') {
+        const emailVal = val.toLowerCase();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+        if (!emailVal) errorMsg = 'Alamat email wajib diisi.';
+        else if (!emailRegex.test(emailVal)) errorMsg = 'Format email tidak valid (contoh: nama@email.com).';
+        else if (isDuplicateEmail(emailVal)) errorMsg = 'Email ini sudah terdaftar! Gunakan email lain atau cek Daftar Peserta.';
+      }
+      if (fieldId === 'reason') {
+        if (!val) errorMsg = 'Alasan mengikuti kegiatan wajib diisi.';
+        else if (val.length < 20) errorMsg = `Alasan minimal 20 karakter (kurang ${20 - val.length} karakter lagi).`;
+        else if (val.length > 300) errorMsg = 'Alasan maksimal 300 karakter.';
+      }
+
+      errEl.textContent = errorMsg ? '⚠️ ' + errorMsg : '';
+      el.classList.toggle('is-invalid', Boolean(errorMsg));
+      el.classList.toggle('is-valid', !errorMsg && val.length > 0);
+      return !errorMsg;
+    }
+
+    function validateAllFieldsWithDetails() {
+      const fieldMeta = [
+        { id: 'fullName', label: 'Nama Lengkap' },
+        { id: 'classInst', label: 'Kelas / Instansi' },
+        { id: 'whatsapp', label: 'Nomor WhatsApp' },
+        { id: 'email', label: 'Email' },
+        { id: 'reason', label: 'Alasan Ingin Mengikuti Kegiatan' }
+      ];
+
+      let firstInvalid = null;
+      for (const field of fieldMeta) {
+        const isValid = validateField(field.id);
+        if (!isValid && !firstInvalid) {
+          firstInvalid = field;
+        }
+      }
+      return firstInvalid;
+    }
+
+    document.getElementById('registrationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      if (registrations.length >= CONFIG.MAX_QUOTA) {
+        updateAllUI();
+        showToast('❌ Pendaftaran ditutup! Kuota 100 peserta sudah penuh.', 'error');
+        return;
+      }
+
+      const firstInvalidField = validateAllFieldsWithDetails();
+      if (firstInvalidField) {
+        const targetEl = document.getElementById(firstInvalidField.id);
+        const specificMsg = document.getElementById('err-' + firstInvalidField.id)?.textContent || `Periksa kolom ${firstInvalidField.label}.`;
+        targetEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => targetEl?.focus({ preventScroll: true }), 220);
+        showToast(specificMsg, 'error');
+        return;
+      }
+
+      const cleanEmail = sanitizeUnicodeWhitespace(document.getElementById('email').value).toLowerCase();
+      const normalizedWa = normalizeWhatsAppNumber(document.getElementById('whatsapp').value);
+      const docId = normalizeEmailDocId(cleanEmail);
+      const now = new Date();
+
+      const newRegistration = {
+        id: 'REG-' + now.getTime(),
+        docId: docId,
+        fullName: sanitizeUnicodeWhitespace(document.getElementById('fullName').value),
+        classInst: sanitizeUnicodeWhitespace(document.getElementById('classInst').value),
+        whatsapp: normalizedWa,
+        email: cleanEmail,
+        reason: sanitizeUnicodeWhitespace(document.getElementById('reason').value),
+        timestamp: formatIndonesianDateTime(now),
+        createdAtMs: now.getTime()
+      };
+
+      // Optimistic Instant Save (<10ms) ke state & safeStorage
+      localRegistrations.push(newRegistration);
+      saveLocalRegistrations();
+      mergeAndRefreshRegistrations();
+
+      // Sinkronisasi ke Cloud & Google Sheets di latar belakang tanpa memblokir UI
+      if (db && currentUser) {
+        try {
+          const targetDocRef = doc(db, 'artifacts', appId, 'public', 'data', CONFIG.COLLECTION_NAME, docId);
+          withTimeout(setDoc(targetDocRef, newRegistration), CONFIG.NETWORK_TIMEOUT_MS).catch(() => {});
+        } catch (_) {}
+      }
+
+      if (getActiveSheetsUrl()) {
+        postToGoogleSheetsBackground({ action: 'create', data: newRegistration });
+      }
+
+      const formEl = document.getElementById('registrationForm');
+      formEl.reset();
+      updateReasonCharCounter();
+      ['fullName', 'classInst', 'whatsapp', 'email', 'reason'].forEach((id) => {
+        document.getElementById(id).classList.remove('is-valid', 'is-invalid');
+        document.getElementById('err-' + id).textContent = '';
+      });
+
+      const ticketNo = Math.min(CONFIG.MAX_QUOTA, registrations.length);
+      const compactPayload = {
+        id: newRegistration.id,
+        fullName: newRegistration.fullName,
+        classInst: newRegistration.classInst,
+        whatsapp: newRegistration.whatsapp,
+        email: newRegistration.email,
+        reason: newRegistration.reason,
+        timestamp: newRegistration.timestamp,
+        createdAtMs: newRegistration.createdAtMs
+      };
+
+      const encodedSync = encodeBase64Unicode(JSON.stringify(compactPayload));
+      const proofToken = `[EA-REG:${encodedSync}]`;
+      const basePageUrl = window.location.origin + window.location.pathname + window.location.search;
+      const magicSyncUrl = `${basePageUrl}#sync=${encodedSync}`;
+
+      document.getElementById('ticketNumberBadge').textContent = `PESERTA #${ticketNo} / ${CONFIG.MAX_QUOTA}`;
+      document.getElementById('ticketSummary').innerHTML =
+        `Terima kasih, <strong>${escapeHTML(newRegistration.fullName)}</strong> (${escapeHTML(newRegistration.classInst)})! Kehadiranmu di <em>English Games Sessions</em> telah tercatat.`;
+      document.getElementById('ticketProofCode').textContent = proofToken;
+
+      const waMessage =
+        `Halo Admin English Activity! 🎮✨\n` +
+        `Saya telah mendaftar *English Games Sessions*:\n\n` +
+        `• *No. Peserta:* #${ticketNo} / ${CONFIG.MAX_QUOTA}\n` +
+        `• *Nama:* ${newRegistration.fullName}\n` +
+        `• *Kelas/Instansi:* ${newRegistration.classInst}\n` +
+        `• *No. WA:* ${newRegistration.whatsapp}\n` +
+        `• *Email:* ${newRegistration.email}\n` +
+        `• *Alasan:* ${newRegistration.reason}\n` +
+        `• *Waktu:* ${newRegistration.timestamp}\n\n` +
+        `Link Sync Otomatis Admin:\n${magicSyncUrl}\n\n` +
+        `${proofToken}`;
+
+      document.getElementById('ticketWaShareBtn').href =
+        `https://wa.me/${CONFIG.COMMITTEE_WA}?text=${encodeURIComponent(waMessage)}`;
+
+      const ticketEl = document.getElementById('successTicket');
+      ticketEl.classList.add('visible');
+      updateQuotaLockState();
+      ticketEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      showToast(`🎉 Berhasil! ${newRegistration.fullName} terdaftar sebagai peserta #${ticketNo}.`, 'success');
+    });
+
+    window.copyTicketProof = function () {
+      const codeText = document.getElementById('ticketProofCode')?.textContent || '';
+      if (!codeText) return;
+      copyTextToClipboard(codeText, 'Kode bukti pendaftaran berhasil disalin! 📋');
+    };
+
+    window.resetSuccessTicket = function () {
+      document.getElementById('successTicket').classList.remove('visible');
+      document.getElementById('fullName').focus();
+    };
+
+    function updateAllUI() {
+      updateQuotaLockState();
+      renderPublicTable();
+      renderAdminTable();
+    }
+
+    function updateQuotaLockState() {
+      const count = registrations.length;
+      const max = CONFIG.MAX_QUOTA;
+      const remaining = Math.max(0, max - count);
+      const percent = Math.min(100, Math.round((count / max) * 100));
+      const isFull = count >= max;
+
+      document.getElementById('quotaText').textContent = `${count} / ${max} Peserta Terdaftar`;
+      document.getElementById('navQuotaBadge').textContent = count;
+      document.getElementById('publicCountLabel').textContent = `${count} / ${max}`;
+      document.getElementById('quotaPercentText').textContent = `${percent}% Terisi`;
+
+      const fillEl = document.getElementById('quotaProgressFill');
+      const barEl = document.getElementById('quotaProgressBar');
+      fillEl.style.width = `${percent}%`;
+      barEl.setAttribute('aria-valuenow', count);
+
+      const pillEl = document.getElementById('quotaRemainingPill');
+      if (isFull) {
+        pillEl.textContent = 'KUOTA PENUH';
+        pillEl.classList.add('full');
+      } else {
+        pillEl.textContent = `Sisa ${remaining} Kuota`;
+        pillEl.classList.remove('full');
+      }
+
+      const closedBanner = document.getElementById('closedBanner');
+      const formInputs = document.querySelectorAll('#registrationForm input, #registrationForm textarea, #registrationForm button');
+
+      if (isFull) {
+        closedBanner.classList.add('visible');
+        formInputs.forEach((el) => (el.disabled = true));
+      } else {
+        closedBanner.classList.remove('visible');
+        formInputs.forEach((el) => (el.disabled = false));
+      }
+
+      document.getElementById('adminStatTotal').textContent = count;
+      document.getElementById('adminStatRemaining').textContent = remaining;
+      document.getElementById('adminStatPercent').textContent = `${percent}%`;
+    }
+
+    function handleRouteFromHash() {
+      const hash = window.location.hash.replace('#', '') || 'daftar';
+      if (hash === 'daftar-peserta') switchView('peserta', 'nav-peserta');
+      else if (hash === 'admin') switchView('admin', 'nav-admin');
+      else switchView('daftar', 'nav-daftar');
+    }
+
+    window.navigateTo = function (route) {
+      window.location.hash = route;
+    };
+
+    function switchView(viewName, navId) {
+      document.querySelectorAll('.view-section').forEach((sec) => sec.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach((btn) => btn.classList.remove('active'));
+      const targetView = document.getElementById('view-' + viewName);
+      const targetNav = navId ? document.getElementById(navId) : null;
+      if (targetView) targetView.classList.add('active');
+      if (targetNav) targetNav.classList.add('active');
+    }
+
+    function maskWhatsApp(phone) {
+      const clean = String(phone || '').replace(/\s+/g, '');
+      if (clean.length < 6) return '08xx****xx';
+      return `${clean.slice(0, 4)}****${clean.slice(-2)}`;
+    }
+
+    window.renderPublicTable = function () {
+      const tbody = document.getElementById('publicTableBody');
+      if (!tbody) return;
+      const keyword = (document.getElementById('publicSearchInput')?.value || '').trim().toLowerCase();
+
+      const filtered = registrations.filter((item) => {
+        if (!keyword) return true;
+        return (
+          (item.fullName || '').toLowerCase().includes(keyword) ||
+          (item.classInst || '').toLowerCase().includes(keyword)
+        );
+      });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="5" class="empty-state">
+              ${registrations.length === 0
+                ? '🎮 Belum ada peserta terdaftar (0 / 100). Jadilah yang pertama mendaftar!'
+                : '🔍 Tidak ada peserta yang cocok dengan kata kunci pencarian.'}
+            </td>
+          </tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered
+        .map((item, idx) => `
+          <tr>
+            <td><strong>${idx + 1}</strong></td>
+            <td><strong>${escapeHTML(item.fullName)}</strong></td>
+            <td>${escapeHTML(item.classInst)}</td>
+            <td><code>${escapeHTML(maskWhatsApp(item.whatsapp))}</code></td>
+            <td style="font-size: 0.82rem; color: var(--text-light);">${escapeHTML(item.timestamp || '-')}</td>
+          </tr>
+        `)
+        .join('');
+    };
+
+    window.copyShareableRegistrationLink = function () {
+      const url = new URL(window.location.href.split('#')[0]);
+      const gsUrl = getActiveSheetsUrl();
+      if (gsUrl) url.searchParams.set('gs', encodeBase64Unicode(gsUrl));
+      copyTextToClipboard(url.toString(), 'Link pendaftaran berhasil disalin! 🔗');
+    };
+
+    window.shareRegistrationLinkToWA = function () {
+      const url = new URL(window.location.href.split('#')[0]);
+      const gsUrl = getActiveSheetsUrl();
+      if (gsUrl) url.searchParams.set('gs', encodeBase64Unicode(gsUrl));
+      const msg =
+        `Halo teman-teman! 🎮✨\n` +
+        `Yuk daftar *English Activity — English Games Sessions* di MAN 1 Palembang!\n` +
+        `Kuota terbatas hanya 100 peserta.\n\n` +
+        `Daftar sekarang di sini:\n${url.toString()}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    };
+
+    function sha256Fallback(ascii) {
+      const rightRotate = (value, amount) => (value >>> amount) | (value << (32 - amount));
+      const mathPow = Math.pow;
+      const maxWord = mathPow(2, 32);
+      let result = '';
+      const words = [];
+      const asciiBitLength = ascii.length * 8;
+      const hash = [];
+      const k = [];
+      let primeCounter = 0;
+      const isComposite = {};
+
+      for (let candidate = 2; primeCounter < 64; candidate++) {
+        if (!isComposite[candidate]) {
+          for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+          hash[primeCounter] = (mathPow(candidate, 0.5) * maxWord) | 0;
+          k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+        }
+      }
+
+      ascii += '\x80';
+      while ((ascii.length % 64) - 56) ascii += '\x00';
+      for (let i = 0; i < ascii.length; i++) {
+        const j = ascii.charCodeAt(i);
+        words[i >> 2] |= j << (((3 - i) % 4) * 8);
+      }
+      words[words.length] = (asciiBitLength / maxWord) | 0;
+      words[words.length] = asciiBitLength;
+
+      for (let j = 0; j < words.length; ) {
+        const w = words.slice(j, (j += 16));
+        const oldHash = hash.slice(0);
+        for (let i = 0; i < 64; i++) {
+          const w15 = w[i - 15], w2 = w[i - 2];
+          const a = hash[0], e = hash[4];
+          const temp1 =
+            hash[7] +
+            (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25)) +
+            ((e & hash[5]) ^ (~e & hash[6])) +
+            k[i] +
+            (w[i] =
+              i < 16
+                ? w[i]
+                : (w[i - 16] +
+                    (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) +
+                    w[i - 7] +
+                    (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) |
+                  0);
+          const temp2 =
+            (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) +
+            ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+          hash.unshift((temp1 + temp2) | 0);
+          hash[4] = (hash[4] + temp1) | 0;
+          hash.pop();
+        }
+        for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+      }
+
+      for (let i = 0; i < 8; i++) {
+        for (let j = 3; j + 1; j--) {
+          const b = (hash[i] >> (j * 8)) & 255;
+          result += (b < 16 ? '0' : '') + b.toString(16);
+        }
+      }
+      return result;
+    }
+
+    function computeSha256Hex(message) {
+      const utf8Bytes = unescape(encodeURIComponent(message));
+      return sha256Fallback(utf8Bytes);
+    }
+
+    function startAdminLockoutCountdown() {
+      const pinInput = document.getElementById('adminPinInput');
+      const unlockBtn = document.getElementById('adminUnlockBtn');
+      const errEl = document.getElementById('err-adminPin');
+
+      if (adminLockoutTimer) clearInterval(adminLockoutTimer);
+      pinInput.disabled = true;
+      unlockBtn.disabled = true;
+
+      const updateTimer = () => {
+        const remainingSec = Math.ceil((adminLockoutUntil - Date.now()) / 1000);
+        if (remainingSec <= 0) {
+          clearInterval(adminLockoutTimer);
+          adminLockoutTimer = null;
+          failedAdminAttempts = 0;
+          pinInput.disabled = false;
+          unlockBtn.disabled = false;
+          errEl.textContent = '';
+          pinInput.focus();
+        } else {
+          errEl.textContent = `⏳ Terlalu banyak percobaan salah. Coba lagi dalam ${remainingSec} detik.`;
+        }
+      };
+
+      updateTimer();
+      adminLockoutTimer = setInterval(updateTimer, 500);
+    }
+
+    window.unlockAdmin = function (e) {
+      e.preventDefault();
+      const pinInput = document.getElementById('adminPinInput');
+      const errEl = document.getElementById('err-adminPin');
+
+      if (Date.now() < adminLockoutUntil) {
+        startAdminLockoutCountdown();
+        return;
+      }
+
+      const candidate = pinInput.value.trim();
+      const hashedCandidate = computeSha256Hex(candidate);
+
+      if (hashedCandidate === CONFIG.ADMIN_PASSWORD_HASH) {
+        isAdminUnlocked = true;
+        failedAdminAttempts = 0;
+        adminLockoutUntil = 0;
+        errEl.textContent = '';
+        pinInput.value = '';
+        document.getElementById('adminLockBox').style.display = 'none';
+        document.getElementById('adminPanelBox').style.display = 'block';
+        renderAdminTable();
+        showToast('Selamat datang di Dashboard Admin! 🔓', 'success');
+      } else {
+        failedAdminAttempts++;
+        pinInput.value = '';
+        if (failedAdminAttempts >= CONFIG.MAX_LOGIN_ATTEMPTS) {
+          adminLockoutUntil = Date.now() + CONFIG.LOCKOUT_SECONDS * 1000;
+          startAdminLockoutCountdown();
+        } else {
+          const left = CONFIG.MAX_LOGIN_ATTEMPTS - failedAdminAttempts;
+          errEl.textContent = `⚠️ Kata sandi salah. Sisa percobaan: ${left}x.`;
+        }
+      }
+    };
+
+    window.lockAdmin = function () {
+      isAdminUnlocked = false;
+      document.getElementById('adminPanelBox').style.display = 'none';
+      document.getElementById('adminLockBox').style.display = 'block';
+    };
+
+    window.saveSheetsEndpoint = function () {
+      const inputEl = document.getElementById('adminSheetsUrlInput');
+      const url = (inputEl?.value || '').trim();
+      if (url && !url.startsWith('https://script.google.com/')) {
+        showToast('URL harus berawalan https://script.google.com/...', 'error');
+        return;
+      }
+      try {
+        safeStorage.setItem(CONFIG.SHEETS_URL_STORAGE_KEY, url);
+      } catch (_) {}
+      updateSyncIndicatorText();
+      showToast(
+        url
+          ? 'URL Google Sheets disimpan! Klik "Salin Link Pendaftaran" untuk dibagikan 💾'
+          : 'URL Google Sheets dihapus.',
+        'success'
+      );
+      if (url) syncFromGoogleSheets(true);
+    };
+
+    window.renderAdminTable = function () {
+      if (!isAdminUnlocked) return;
+      const tbody = document.getElementById('adminTableBody');
+      const keyword = (document.getElementById('adminSearchInput')?.value || '').trim().toLowerCase();
+
+      const filtered = registrations.filter((item) => {
+        if (!keyword) return true;
+        return (
+          (item.fullName || '').toLowerCase().includes(keyword) ||
+          (item.classInst || '').toLowerCase().includes(keyword) ||
+          (item.email || '').toLowerCase().includes(keyword) ||
+          (item.reason || '').toLowerCase().includes(keyword)
+        );
+      });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="9" class="empty-state">
+              📭 Belum ada data pendaftar yang ditampilkan (0 / 100).
+            </td>
+          </tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered
+        .map((item, idx) => `
+          <tr>
+            <td><strong>${idx + 1}</strong></td>
+            <td><strong>${escapeHTML(item.fullName)}</strong></td>
+            <td>${escapeHTML(item.classInst)}</td>
+            <td>
+              <a href="https://wa.me/${formatWaLink(item.whatsapp)}" target="_blank" rel="noopener" style="color: var(--tosca); font-weight: 600; text-decoration: none;">
+                ${escapeHTML(item.whatsapp)}
+              </a>
+            </td>
+            <td>${escapeHTML(item.email)}</td>
+            <td class="reason-cell">${escapeHTML(item.reason)}</td>
+            <td style="font-size: 0.8rem; white-space: nowrap;">${escapeHTML(item.timestamp || '-')}</td>
+            <td><span class="status-chip">✓ ${escapeHTML(item.syncSource || 'Tercatat')}</span></td>
+            <td>
+              <button type="button" class="btn-danger-sm" onclick="requestDeleteRegistrant('${escapeHTML(item.email)}')">
+                🗑️ Hapus
+              </button>
+            </td>
+          </tr>
+        `)
+        .join('');
+    };
+
+    window.requestDeleteRegistrant = function (email) {
+      const target = registrations.find((r) => r.email === email);
+      if (!target) return;
+      pendingDeleteItem = target;
+      document.getElementById('confirmModalMessage').textContent =
+        `Hapus pendaftar "${target.fullName}" (${target.email}) dari daftar hadir?`;
+      document.getElementById('confirmModal').classList.add('open');
+    };
+
+    window.closeConfirmModal = function () {
+      pendingDeleteItem = null;
+      document.getElementById('confirmModal').classList.remove('open');
+    };
+
+    document.getElementById('confirmModalYesBtn').addEventListener('click', async () => {
+      if (!pendingDeleteItem) return;
+      const target = pendingDeleteItem;
+      closeConfirmModal();
+
+      const emailNorm = target.email.trim().toLowerCase();
+      localRegistrations = localRegistrations.filter((r) => r.email.trim().toLowerCase() !== emailNorm);
+      cloudRegistrations = cloudRegistrations.filter((r) => r.email.trim().toLowerCase() !== emailNorm);
+      sheetsRegistrations = sheetsRegistrations.filter((r) => r.email.trim().toLowerCase() !== emailNorm);
+      saveLocalRegistrations();
+      mergeAndRefreshRegistrations();
+
+      showToast(`Data ${target.fullName} berhasil dihapus.`, 'success');
+
+      if (db && currentUser) {
+        try {
+          const docId = target.docId || normalizeEmailDocId(emailNorm);
+          const targetDocRef = doc(db, 'artifacts', appId, 'public', 'data', CONFIG.COLLECTION_NAME, docId);
+          await withTimeout(deleteDoc(targetDocRef), CONFIG.NETWORK_TIMEOUT_MS);
+        } catch (_) {}
+      }
+
+      if (getActiveSheetsUrl()) {
+        postToGoogleSheetsBackground({ action: 'delete', email: emailNorm });
+      }
+    });
+
+    window.openImportModal = function () {
+      document.getElementById('importDataInput').value = '';
+      document.getElementById('importModal').classList.add('open');
+    };
+
+    window.closeImportModal = function () {
+      document.getElementById('importModal').classList.remove('open');
+    };
+
+    window.processImportData = function () {
+      const raw = (document.getElementById('importDataInput')?.value || '').trim();
+      if (!raw) {
+        showToast('Tempelkan pesan WhatsApp atau kode bukti terlebih dahulu.', 'error');
+        return;
+      }
+
+      const extractedRecords = [];
+      const tokenMatches = [...raw.matchAll(/\[EA-REG:([A-Za-z0-9\-_=]+)\]/g)];
+      tokenMatches.forEach((m) => {
+        try {
+          const obj = JSON.parse(decodeBase64Unicode(m[1]));
+          if (obj && obj.email) extractedRecords.push(obj);
+        } catch (_) {}
+      });
+
+      const urlMatches = [...raw.matchAll(/#sync=([A-Za-z0-9\-_=]+)/g)];
+      urlMatches.forEach((m) => {
+        try {
+          const obj = JSON.parse(decodeBase64Unicode(m[1]));
+          if (obj && obj.email) extractedRecords.push(obj);
+        } catch (_) {}
+      });
+
+      if (extractedRecords.length === 0) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) extractedRecords.push(...parsed);
+          else if (parsed && parsed.email) extractedRecords.push(parsed);
+        } catch (_) {}
+      }
+
+      if (extractedRecords.length === 0) {
+        showToast('Tidak ditemukan kode bukti [EA-REG:...] atau link #sync= yang valid.', 'error');
+        return;
+      }
+
+      const added = ingestParticipantRecords(extractedRecords);
+      closeImportModal();
+
+      if (added > 0) {
+        showToast(`✅ Berhasil mengimpor ${added} peserta baru ke daftar hadir!`, 'success');
+      } else {
+        showToast('Semua peserta dalam pesan tersebut sudah terdaftar sebelumnya.', 'success');
+      }
+    };
+
+    window.openSheetsGuideModal = function () {
+      document.getElementById('sheetsGuideModal').classList.add('open');
+    };
+
+    window.closeSheetsGuideModal = function () {
+      document.getElementById('sheetsGuideModal').classList.remove('open');
+    };
+
+    window.copyAppsScriptCode = function () {
+      const code = document.getElementById('appsScriptCodeBlock')?.textContent || '';
+      copyTextToClipboard(code, 'Kode Google Apps Script berhasil disalin! 📋');
+    };
+
+    window.exportToCSV = function () {
+      if (registrations.length === 0) {
+        showToast('Belum ada data pendaftar untuk di-export.', 'error');
+        return;
+      }
+
+      const headers = ['No', 'Nama Lengkap', 'Kelas / Instansi', 'Nomor WhatsApp', 'Email', 'Alasan Mengikuti', 'Waktu Daftar'];
+      const rows = registrations.map((item, idx) => [
+        idx + 1,
+        item.fullName,
+        item.classInst,
+        item.whatsapp,
+        item.email,
+        item.reason,
+        item.timestamp
+      ]);
+
+      const csvContent =
+        '\uFEFF' +
+        [headers, ...rows]
+          .map((row) =>
+            row
+              .map((cell) => `"${String(cell ?? '').replace(/"/g, '""')}"`)
+              .join(',')
+          )
+          .join('\r\n');
+
+      downloadBlob(csvContent, 'text/csv;charset=utf-8;', 'English_Activity_Registrations.csv');
+      showToast('File CSV berhasil diunduh! 📄', 'success');
+    };
+
+    window.exportToExcel = function () {
+      if (registrations.length === 0) {
+        showToast('Belum ada data pendaftar untuk di-export.', 'error');
+        return;
+      }
+
+      const tableRows = registrations
+        .map(
+          (item, idx) => `
+          <tr>
+            <td>${idx + 1}</td>
+            <td>${escapeHTML(item.fullName)}</td>
+            <td>${escapeHTML(item.classInst)}</td>
+            <td style="mso-number-format:'\\@';">${escapeHTML(item.whatsapp)}</td>
+            <td>${escapeHTML(item.email)}</td>
+            <td>${escapeHTML(item.reason)}</td>
+            <td>${escapeHTML(item.timestamp)}</td>
+          </tr>`
+        )
+        .join('');
+
+      const excelHTML = `
+        <html xmlns:o="urn:schemas-microsoft-com:office:office"
+              xmlns:x="urn:schemas-microsoft-com:office:excel"
+              xmlns="http://www.w3.org/TR/REC-html40">
+        <head><meta charset="UTF-8"></head>
+        <body>
+          <table border="1">
+            <thead>
+              <tr style="background-color:#0d9488; color:#ffffff; font-weight:bold;">
+                <th>No</th>
+                <th>Nama Lengkap</th>
+                <th>Kelas / Instansi</th>
+                <th>Nomor WhatsApp</th>
+                <th>Email</th>
+                <th>Alasan Mengikuti Kegiatan</th>
+                <th>Waktu Daftar</th>
+              </tr>
+            </thead>
+            <tbody>${tableRows}</tbody>
+          </table>
+        </body>
+        </html>`;
+
+      downloadBlob(excelHTML, 'application/vnd.ms-excel;charset=utf-8;', 'English_Activity_Registrations.xls');
+      showToast('File Excel berhasil diunduh! 📊', 'success');
+    };
+
+    function downloadBlob(content, mimeType, filename) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg, 'success');
+      } catch (_) {
+        showToast('Gagal menyalin teks secara otomatis.', 'error');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = `toast ${type}`;
+      toast.textContent = message;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(10px)';
+        toast.style.transition = 'all 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 3800);
+    }
+
+    function escapeHTML(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatWaLink(phone) {
+      let clean = String(phone || '').replace(/[^0-9]/g, '');
+      if (clean.startsWith('0')) clean = '62' + clean.slice(1);
+      return clean;
+    }
+
+    function formatIndonesianDateTime(date) {
+      return date.toLocaleString('id-ID', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+  </script>
+</body>
+</html>
